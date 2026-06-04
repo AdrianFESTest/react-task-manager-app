@@ -1,0 +1,50 @@
+.page {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.page h1 {
+  margin: 0 0 var(--space-2);
+  font-size: clamp(2rem, 5vw, 3.2rem);
+}
+
+.page p {
+  color: var(--color-muted);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-4);
+  align-items: flex-start;
+  margin-bottom: var(--space-5);
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: var(--space-5) 0;
+}
+
+.filters button {
+  padding: 10px 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.filters .activeFilter {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: white;
+}
+
+.backLink {
+  display: inline-block;
+  margin-bottom: var(--space-5);
+  color: var(--color-primary);
+  font-weight: 700;
+  text-decoration: none;
+}
